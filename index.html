@@ -1,0 +1,117 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Diet & Exercise Tracker</title>
+</head>
+<body>
+
+    <!-- Main Table -->
+    <table width="90%" border="1" align="center" cellpadding="10">
+        
+        <!-- Step 2: Banner -->
+        <tr>
+            <td colspan="2" align="center" bgcolor="#cce5ff">
+                <h1>Weekly Diet & Exercise Tracker</h1>
+                <p>Track your meals and workouts throughout the week</p>
+            </td>
+        </tr>
+
+        <!-- Step 3: Two Columns (Form on left, Multimedia on right) -->
+        <tr valign="top">
+            
+            <!-- Step 4: Left Column - Form -->
+            <td width="50%">
+                <form>
+                    
+                    <!-- Personal Info -->
+                    <fieldset>
+                        <legend><b>Personal Information</b></legend>
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="name"><br><br>
+
+                        <label for="age">Age:</label><br>
+                        <input type="number" id="age" name="age"><br><br>
+
+                        <label for="gender">Gender:</label><br>
+                        <input type="radio" id="male" name="gender" value="Male"> Male
+                        <input type="radio" id="female" name="gender" value="Female"> Female
+                    </fieldset>
+                    <br>
+
+                    <!-- Step 5: Diet Tracking -->
+                    <fieldset>
+                        <legend><b>Diet Tracking</b></legend>
+                        <label for="day">Select Day:</label>
+                        <select id="day" name="day">
+                            <option>Monday</option>
+                            <option>Tuesday</option>
+                            <option>Wednesday</option>
+                            <option>Thursday</option>
+                            <option>Friday</option>
+                            <option>Saturday</option>
+                            <option>Sunday</option>
+                        </select><br><br>
+
+                        <label for="breakfast">Breakfast:</label><br>
+                        <input type="text" id="breakfast" name="breakfast"><br><br>
+
+                        <label for="lunch">Lunch:</label><br>
+                        <input type="text" id="lunch" name="lunch"><br><br>
+
+                        <label for="dinner">Dinner:</label><br>
+                        <input type="text" id="dinner" name="dinner"><br><br>
+
+                        <label for="snacks">Snacks:</label><br>
+                        <input type="text" id="snacks" name="snacks"><br><br>
+                    </fieldset>
+                    <br>
+
+                    <!-- Step 6: Exercise Tracking -->
+                    <fieldset>
+                        <legend><b>Exercise Tracking</b></legend>
+                        <label for="exercise-type">Exercise Type:</label><br>
+                        <input type="text" id="exercise-type" name="exercise-type"><br><br>
+
+                        <label for="duration">Duration (minutes):</label><br>
+                        <input type="number" id="duration" name="duration"><br><br>
+
+                        <label for="intensity">Intensity:</label><br>
+                        <select id="intensity" name="intensity">
+                            <option>Low</option>
+                            <option>Moderate</option>
+                            <option>High</option>
+                        </select><br><br>
+                    </fieldset>
+                    <br>
+
+                    <!-- Step 7: Submit and Reset Buttons -->
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+
+                </form>
+            </td>
+
+            <!-- Step 8: Right Column - Multimedia -->
+            <td width="50%" align="center">
+                <h3>Motivational Fitness Video</h3>
+                    <iframe src="https://www.youtube.com/embed/gjKnhr1VmNY&list=RDgjKnhr1VmNY&start_radio=1">
+                    Your browser does not support the video tag.
+                <p>Stay consistent and reach your health goals!</p>
+            </td>
+
+        </tr>
+    </table>
+
+</body>
+</html>
+</body>
+</html>
